@@ -2,4 +2,6 @@
 ## Seho Oh
 ### index.md
 
-message for the change
+
+![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
+
